@@ -1,0 +1,13 @@
+{
+  "projectId": "69127083",
+  "functions": {
+    "admin-users": {
+      "hasChanged": false,
+      "hash": "b75aa3ef1e19a0fe0091b390623117fdbf66314f5c34b8c2871f4fc099291858"
+    },
+    "ai-chat": {
+      "hasChanged": false,
+      "hash": "8492eaf9fb7bd5a2aa7209d61319d09dab45bf1ad76b922a35bd9c2c9277033b"
+    }
+  }
+}
